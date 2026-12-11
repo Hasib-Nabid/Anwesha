@@ -1,16 +1,73 @@
-# React + Vite
+# Anwesha
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A full-stack peer-to-peer skill-sharing and micro-task web platform built with the MERN stack.**
 
-Currently, two official plugins are available:
+[![Live Deployment](https://img.shields.io/badge/Deployment-Live-2ea44f?style=flat-square)](https://anwesha-diu.vercel.app/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square)](https://www.mongodb.com/)
+[![Express.js](https://img.shields.io/badge/Express.js-Backend_API-000000?style=flat-square)](https://expressjs.com/)
+[![React](https://img.shields.io/badge/React-Frontend-0969da?style=flat-square)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933?style=flat-square)](https://nodejs.org/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Live Application:** [https://anwesha-diu.vercel.app/](https://anwesha-diu.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
- 
-## Expanding the ESLint configuration
+## Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Anwesha is a community skill-sharing web application where users exchange help using digital reward points instead of money. Members earn points by completing tasks and helping others, then spend those points to get assistance with their own projects—making peer support simple, accessible, and transparent.
+
+---
+
+## Key Features
+
+| Feature | Description |
+| :--- | :--- |
+| **Reward Point System** | Users earn reward points for helping others and spend points when posting new help requests, creating a cash-free community economy. |
+| **Get Help & Offer Skills** | Simple workflows to post a task request with a point reward, browse open requests, or list your own skills and services. |
+| **Skill Categories** | Organized across Development & IT, Design & Creative, Writing & Translation, Sales & Marketing, Finance & Accounting, Admin & Customer Support, Engineering & Architecture, and AI & Machine Learning. |
+| **Profiles & Trust Ratings** | Helper profiles showcase user ratings, reviews, helpfulness scores, availability status, and total points earned. |
+| **Community & Exploration** | Dedicated pages for browsing projects, understanding how rewards work, viewing top contributors on the leaderboard, and reading success stories. |
+
+---
+
+## Tech Stack
+
+- **Database:** MongoDB (stores user profiles, skill listings, task requests, and reward point balances)
+- **Backend:** Node.js & Express.js (handles REST APIs, user authentication, and application logic)
+- **Frontend:** React, React Router (`react-router-dom`), React Icons (`react-icons`), and responsive CSS
+- **Hosting:** Vercel
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18.0 or higher)
+- npm (v9.0 or higher)
+- MongoDB (local installation or MongoDB Atlas URI)
+
+### Installation
+
+```bash
+git clone https://github.com/Hasib-Nabid/Anwesha.git
+cd Anwesha
+npm install
+```
+
+
+### Run Locally
+
+```bash
+# Start the development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+---
+
+## License
+
+Copyright © 2026 Anwesha Inc. All rights reserved.
